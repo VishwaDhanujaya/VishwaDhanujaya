@@ -18,7 +18,7 @@
 
 <br>
 
-CS student and software developer, currently working as an intern. I build all kinds of things — web apps, mobile apps, data pipelines, and AI-powered tools. I care about writing code that's clean, systems that scale, and products that actually work.
+Computer Science graduate and software developer, currently working as an intern. I build all kinds of things — web apps, mobile apps, data pipelines, and AI-powered tools. I care about writing code that's clean, systems that scale, and products that actually work.
 
 <br>
 
