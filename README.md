@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:1a1a1a&height=160&section=header&text=Vishwa%20Dhanujaya&fontSize=40&fontColor=ffffff&fontAlignY=58&desc=CS%20Student%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Intern&descSize=14&descAlignY=78&descColor=555555" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:1a1a1a&height=160&section=header&text=Vishwa%20Dhanujaya&fontSize=40&fontColor=ffffff&fontAlignY=58&desc=CS%20Graduate%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Intern&descSize=14&descAlignY=78&descColor=555555" width="100%" />
 
 <br>
 
